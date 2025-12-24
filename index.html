@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Imposter</title>
+</head>
+<body>
+    <table>
+        <td>
+            <button id="addPlayerBtn">Add Player</button>
+        </td>
+        <td>
+            <button id="removePlayerBtn">Remove Player</button>
+        </td>
+    </table>
+    <div id="playersContainer"></div>
+    <label id="categoryLabel" for="category">Category:</label>
+    <select name="category" id="category">
+        <option value="everyday">Everyday Objects</option>
+        <option value="famous">Famous People</option>
+        <option value="food">Food & Drink</option>
+    </select>
+    <br>
+    <button id="start">Start Game</button>
+    <div id="gameContainer">
+        <p id="name"></p>
+        <p id="tap"></p>
+        <strong><p id="word"></p></strong>
+    </div>
+    <button id="next">Next Player</button>
+    <button id="reset">Reset</button>
+</body>
+<script src="script.js" defer></script>
+</html>
